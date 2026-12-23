@@ -1,0 +1,15 @@
+1. c
+2. 
+  a) 120
+  b) 91111
+  d)
+citeşte n,k (numere naturale)
+p<-1
+┌pentru 1, k
+│ c<-n%10
+│ ┌dacă c%2=1 atunci
+│ │ p<-p*c
+│ └■
+│ n<-[n/10]
+└■
+scrie p
