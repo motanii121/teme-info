@@ -1,0 +1,21 @@
+1. a)
+2.
+  a) 27590
+  b) 72 54 10 0
+  d)
+citeşte x
+n ← 0
+┌dacă x ≠ 0 atunci
+│ ┌repetă
+│ │ y ← x; c ← 0
+│ │ ┌dacă y > 0 atunci
+│ │ │ ┌repetă
+│ │ │ │ ┌dacă y%10 > c atunci c ← y%10 └■
+│ │ │ │ y ← [y/10]
+│ │ │ └până când y = 0
+│ │ └■
+│ │ n ← n*10 + c
+│ │ citeşte x
+│ └până când x = 0
+└■
+scrie n

@@ -1,0 +1,16 @@
+1. a)
+2.
+  a) ***#***
+  b) 12
+  d)
+citeşte n
+i ← 1
+┌cât timp i ≤ n-1 execută
+│ ┌dacă i%2 = 0 atunci scrie '#' └■
+│ j ← i + 1
+│ ┌cât timp j ≤ n execută
+│ │ scrie '*'
+│ │ j ← j + 1
+│ └■
+│ i ← i + 1
+└■
