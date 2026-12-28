@@ -1,0 +1,16 @@
+1. b)
+2.
+  a) AAAB
+  b) 1,11    11, 1
+  d)
+citeşte x, y
+┌dacă x < y atunci
+│ x ← x - y; y ← x + y; x ← y - x
+└■
+┌dacă x ≥ y atunci
+│ ┌repetă
+│ │ scrie 'A'
+│ │ x ← x - y
+│ └până când x < y
+└■
+scrie 'B'

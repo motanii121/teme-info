@@ -1,0 +1,15 @@
+1. c)
+2.
+  a) 831
+  b) 1234
+  d)
+citeşte n
+a ← n%10; m ← 0
+┌dacă n > 9 atunci
+│ ┌repetă
+│ │ n ← [n/10]; b ← n%10
+│ │ dacă a > b atunci m ← m*10 + b
+│ │ a ← b
+│ └până când n ≤ 9
+└■
+scrie m

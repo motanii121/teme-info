@@ -1,0 +1,4 @@
+2. a)
+4. 
+if (strchr("aeiou", a[i]) != NULL) cout << '*';
+else cout << a[i];
